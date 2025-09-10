@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1a1a2e" rx="50"/>
+  <text x="256" y="350" font-size="320" text-anchor="middle" fill="#00d4ff">👥</text>
+  <circle cx="256" cy="256" r="240" fill="none" stroke="#00d4ff" stroke-width="4" opacity="0.3"/>
+</svg>
